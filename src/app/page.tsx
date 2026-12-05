@@ -17,7 +17,7 @@ export default function Home() {
       <StatsBar />
       <AboutSection />
       <ServicesSection />
-      <GallerySection />
+      {/* <GallerySection /> */}
       <WhyUsSection />
       <CTABanner />
       <ContactSection />

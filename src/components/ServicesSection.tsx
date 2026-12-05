@@ -7,32 +7,32 @@ const services = [
   {
     title: 'EOT Cranes',
     description: 'Electric Overhead Travelling cranes for heavy-duty industrial lifting in factories and warehouses.',
-    image: '/assets/images/bg1.jpeg',
+    image: '/assets/images/solution_section/eot_crane.png',
   },
   {
     title: 'Overhead Cranes',
     description: 'Single and double girder overhead cranes engineered for precise load handling across your facility.',
-    image: '/assets/images/bg2.jpeg',
+    image: '/assets/images/solution_section/overhead_crane.png',
   },
   {
     title: 'Gantry Cranes',
     description: 'Freestanding gantry crane systems for outdoor yards, shipyards, and open workshop areas.',
-    image: '/assets/images/bg5.jpeg',
+    image: '/assets/images/solution_section/gantry_crane.png',
   },
   {
     title: 'Jib Cranes',
     description: 'Wall-mounted and pillar-mounted jib cranes for localised lifting in production cells.',
-    image: '/assets/images/bg6.jpeg',
+    image: '/assets/images/solution_section/jib_crane.png',
   },
   {
     title: 'Wire Rope Hoists',
     description: 'High-performance wire rope hoists with variable speed drives for smooth and safe material handling.',
-    image: '/assets/images/bg7.jpeg',
+    image: '/assets/images/solution_section/wire_rope_hoists.png',
   },
   {
     title: 'Maintenance & AMC',
     description: 'Comprehensive annual maintenance contracts and 24×7 breakdown support for all crane systems.',
-    image: '/assets/images/bg8.jpeg',
+    image: '/assets/images/solution_section/maintenance.png',
   },
 ];
 

@@ -4,9 +4,9 @@ import { Box, Container, Grid, Typography } from '@mui/material';
 
 const stats = [
   { number: '25+', label: 'Years Experience' },
-  { number: '500+', label: 'Projects Delivered' },
-  { number: '50+', label: 'Ton Capacity' },
-  { number: 'PAN', label: 'India Network' },
+  { number: '100+', label: 'Projects Delivered' },
+  { number: '25+', label: 'Ton Capacity' },
+  { number: 'All', label: 'Over Tamilnadu' },
 ];
 
 export default function StatsBar() {

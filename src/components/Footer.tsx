@@ -8,8 +8,8 @@ import PhoneIcon from '@mui/icons-material/Phone';
 import LocationOnIcon from '@mui/icons-material/LocationOn';
 
 const footerLinks = {
-  Company: ['Home', 'About Us', 'Services', 'Products', 'Blogs', 'Contact Us', 'Industries'],
-  'Quick Links': ['Clients', 'Testimonials', 'FAQs', 'Certifications', 'Company Profile'],
+  Company: ['Home', 'About Us', 'Services', 'Contact Us', 'Industries'],
+  // 'Quick Links': ['Clients', 'Testimonials', 'FAQs', 'Certifications', 'Company Profile'],
 };
 
 export default function Footer() {
@@ -19,35 +19,36 @@ export default function Footer() {
         <Grid container spacing={{ xs: 5, md: 8 }}>
           {/* Brand */}
           <Grid size={{ xs: 12, md: 4 }}>
-            <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, mb: 3 }}>
+            <Box
+              component="a"
+              href="#home"
+              sx={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                bgcolor: '#ffffff',
+                px: 1.5,
+                py: 1,
+                borderRadius: '4px',
+                mb: 3,
+                textDecoration: 'none',
+              }}
+            >
               <Box
+                component="img"
+                src="/assets/logo/logo.svg"
+                alt="S Four S Engineering Logo"
                 sx={{
-                  width: 48,
-                  height: 48,
-                  background: 'linear-gradient(135deg, #FFC107 0%, #FF8F00 100%)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  fontWeight: 900,
-                  fontSize: '1.4rem',
-                  color: '#000',
-                  borderRadius: '4px',
+                  height: 44,
+                  width: 'auto',
+                  display: 'block',
                 }}
-              >
-                C
-              </Box>
-              <Box>
-                <Typography sx={{ fontWeight: 900, fontSize: '1.1rem', lineHeight: 1, letterSpacing: '0.05em' }}>CRANE</Typography>
-                <Typography sx={{ fontWeight: 400, fontSize: '0.6rem', color: '#888', letterSpacing: '0.15em', textTransform: 'uppercase' }}>
-                  LIFTING SOLUTIONS
-                </Typography>
-              </Box>
+              />
             </Box>
             <Typography sx={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.85rem', lineHeight: 1.8, mb: 3, maxWidth: 280 }}>
               Industrial crane manufacturing and material handling solutions backed by 25+ years of engineering experience, designed for serious lifting performance across India and international markets.
             </Typography>
             <Box sx={{ display: 'flex', gap: 1 }}>
-              {[LinkedInIcon, WhatsAppIcon, EmailIcon].map((Icon, i) => (
+              {[WhatsAppIcon, EmailIcon].map((Icon, i) => (
                 <IconButton
                   key={i}
                   sx={{
@@ -110,9 +111,9 @@ export default function Footer() {
               Get In Touch
             </Typography>
             {[
-              { icon: <PhoneIcon sx={{ fontSize: '0.9rem' }} />, text: '+91 98182 18650' },
+              { icon: <PhoneIcon sx={{ fontSize: '0.9rem' }} />, text: '+91 99448 24727' },
               { icon: <EmailIcon sx={{ fontSize: '0.9rem' }} />, text: 'info@cranelifting.in' },
-              { icon: <LocationOnIcon sx={{ fontSize: '0.9rem' }} />, text: 'Industrial Area, Ghaziabad, Uttar Pradesh 201002, India' },
+              { icon: <LocationOnIcon sx={{ fontSize: '0.9rem' }} />, text: '43/4, Vadugan Thottam, Donbosco Puram, Vellakinaru, Coimbatore - 641 029.' },
             ].map((item, i) => (
               <Box key={i} sx={{ display: 'flex', gap: 1.5, mb: 2, alignItems: 'flex-start' }}>
                 <Box sx={{ color: '#FFC107', flexShrink: 0, mt: 0.2 }}>{item.icon}</Box>
@@ -128,7 +129,7 @@ export default function Footer() {
 
         <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, justifyContent: 'space-between', gap: 2 }}>
           <Typography sx={{ color: 'rgba(255,255,255,0.3)', fontSize: '0.8rem' }}>
-            © 2024 Crane Lifting Solutions. All Rights Reserved.
+            © 2026 S Four S Engineering. All Rights Reserved.
           </Typography>
           <Box sx={{ display: 'flex', gap: 3 }}>
             {['Privacy Policy', 'Contact'].map((link) => (

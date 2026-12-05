@@ -6,21 +6,21 @@ import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 
 const slides = [
   {
-    image: '/assets/images/bg1.jpeg',
+    image: '/assets/images/hero_section/hero_image_1.png',
     tag: 'EOT Crane Solutions — India',
     headline1: 'EOT CRANES',
     headline2: 'BUILT TO PERFORM.',
     sub: 'Looking for a crane manufacturer? We provide EOT and overhead crane solutions for manufacturing plants, workshops, warehouses and industrial material handling applications.',
   },
   {
-    image: '/assets/images/bg2.jpeg',
+    image: '/assets/images/hero_section/hero_image_2.png',
     tag: 'Overhead Crane — Manufacturing',
     headline1: 'ENGINEERING',
     headline2: 'EXCELLENCE.',
     sub: 'Precision-engineered lifting solutions designed for heavy-duty industrial applications. Reliable, safe, and built to last.',
   },
   {
-    image: '/assets/images/bg3.jpeg',
+    image: '/assets/images/hero_section/hero_image_3.png',
     tag: 'Industrial Lifting — Nationwide',
     headline1: 'HEAVY LIFTING',
     headline2: 'MADE SIMPLE.',

@@ -22,7 +22,7 @@ const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
-  { label: 'Products', href: '#products' },
+  // { label: 'Products', href: '#products' },
   { label: 'Industries', href: '#industries' },
   { label: 'Contact', href: '#contact' },
 ];
@@ -45,31 +45,21 @@ export default function Navbar() {
         <Container maxWidth="xl">
           <Toolbar disableGutters sx={{ justifyContent: 'space-between', py: 0.5 }}>
             {/* Logo */}
-            <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
+            <Box
+              component="a"
+              href="#home"
+              sx={{ display: 'flex', alignItems: 'center', textDecoration: 'none' }}
+            >
               <Box
+                component="img"
+                src="/assets/logo/logo.svg"
+                alt="S Four S Engineering Logo"
                 sx={{
-                  width: 48,
-                  height: 48,
-                  background: 'linear-gradient(135deg, #FFC107 0%, #FF8F00 100%)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  fontWeight: 900,
-                  fontSize: '1.4rem',
-                  color: '#000',
-                  borderRadius: '4px',
+                  height: { xs: 40, md: 48 },
+                  width: 'auto',
+                  display: 'block',
                 }}
-              >
-                C
-              </Box>
-              <Box>
-                <Box sx={{ fontWeight: 900, fontSize: '1.1rem', lineHeight: 1, color: '#1a1a1a', letterSpacing: '0.05em' }}>
-                  CRANE
-                </Box>
-                <Box sx={{ fontWeight: 400, fontSize: '0.6rem', color: '#888', letterSpacing: '0.15em', textTransform: 'uppercase' }}>
-                  LIFTING SOLUTIONS
-                </Box>
-              </Box>
+              />
             </Box>
 
             {/* Desktop nav */}

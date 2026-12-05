@@ -1,20 +1,33 @@
 'use client';
-import React, { useState } from 'react';
+import React from 'react';
 import {
   Box,
   Container,
   Grid,
   Typography,
-  TextField,
-  Button,
-  MenuItem,
   Paper,
-  Snackbar,
-  Alert,
+  Button,
 } from '@mui/material';
 import PhoneIcon from '@mui/icons-material/Phone';
 import EmailIcon from '@mui/icons-material/Email';
 import LocationOnIcon from '@mui/icons-material/LocationOn';
+import OpenInNewIcon from '@mui/icons-material/OpenInNew';
+
+// Update this with your exact office coordinates (e.g. '11.0698,76.9560')
+const OFFICE_LOCATION_QUERY =
+  '43/4, Vadugan Thottam, Donbosco Puram, Vellakinaru, Coimbatore - 641 029';
+
+const GOOGLE_MAPS_EMBED_URL = `https://maps.google.com/maps?q=${encodeURIComponent(
+  OFFICE_LOCATION_QUERY
+)}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+
+const GOOGLE_MAPS_LINK_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+  OFFICE_LOCATION_QUERY
+)}`;
+
+/* Form imports & config (uncomment if re-enabling the enquiry form)
+import { useState } from 'react';
+import { TextField, MenuItem, Snackbar, Alert } from '@mui/material';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 
 const craneTypes = [
@@ -27,8 +40,10 @@ const craneTypes = [
   'Maintenance / AMC',
   'Other',
 ];
+*/
 
 export default function ContactSection() {
+  /* Form state & handlers (uncomment if re-enabling the enquiry form)
   const [form, setForm] = useState({ name: '', company: '', phone: '', email: '', craneType: '', message: '' });
   const [snack, setSnack] = useState(false);
 
@@ -51,6 +66,7 @@ export default function ContactSection() {
     },
     '& .MuiInputLabel-root.Mui-focused': { color: '#FFC107' },
   };
+  */
 
   return (
     <Box id="contact" sx={{ py: { xs: 8, md: 12 }, bgcolor: '#f5f5f5' }}>
@@ -89,12 +105,12 @@ export default function ContactSection() {
 
             {/* Contact details */}
             {[
-              { icon: <PhoneIcon />, label: 'Call Us', value: '+91 98182 18650' },
+              { icon: <PhoneIcon />, label: 'Call Us', value: '+91 99448 24727' },
               { icon: <EmailIcon />, label: 'Email', value: 'info@cranelifting.in' },
               {
                 icon: <LocationOnIcon />,
                 label: 'Our Office',
-                value: 'Industrial Area, Ghaziabad, Uttar Pradesh, India',
+                value: '43/4, Vadugan Thottam, Donbosco Puram, Vellakinaru, Coimbatore - 641 029.',
               },
             ].map((item, i) => (
               <Box key={i} sx={{ display: 'flex', gap: 2, mb: 3 }}>
@@ -124,7 +140,83 @@ export default function ContactSection() {
             ))}
           </Grid>
 
-          {/* Form side */}
+          {/* Google Map side (same dimensions as the previous form card) */}
+          <Grid size={{ xs: 12, md: 7 }}>
+            <Paper
+              elevation={0}
+              sx={{
+                borderRadius: 0,
+                border: '1px solid #e0e0e0',
+                bgcolor: '#fff',
+                height: '100%',
+                minHeight: { xs: 420, md: 520 },
+                display: 'flex',
+                flexDirection: 'column',
+                overflow: 'hidden',
+              }}
+            >
+              <Box
+                component="iframe"
+                title="Office Location Map"
+                src={GOOGLE_MAPS_EMBED_URL}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+                sx={{
+                  width: '100%',
+                  flex: 1,
+                  minHeight: { xs: 340, md: 440 },
+                  border: 0,
+                  display: 'block',
+                }}
+              />
+              <Box
+                sx={{
+                  bgcolor: '#1a1a1a',
+                  color: '#fff',
+                  px: { xs: 2.5, md: 3 },
+                  py: 2,
+                  display: 'flex',
+                  flexDirection: { xs: 'column', sm: 'row' },
+                  alignItems: { xs: 'flex-start', sm: 'center' },
+                  justifyContent: 'space-between',
+                  gap: 2,
+                }}
+              >
+                <Box>
+                  <Typography sx={{ fontWeight: 800, fontSize: '0.9rem', color: '#FFC107', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+                    S Four S Engineering — Office
+                  </Typography>
+                  <Typography sx={{ color: 'rgba(255,255,255,0.75)', fontSize: '0.8rem', mt: 0.3 }}>
+                    43/4, Vadugan Thottam, Donbosco Puram, Vellakinaru, Coimbatore - 641 029.
+                  </Typography>
+                </Box>
+                <Button
+                  component="a"
+                  href={GOOGLE_MAPS_LINK_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  variant="contained"
+                  size="small"
+                  endIcon={<OpenInNewIcon sx={{ fontSize: '0.95rem' }} />}
+                  sx={{
+                    bgcolor: '#FFC107',
+                    color: '#000',
+                    fontWeight: 700,
+                    fontSize: '0.75rem',
+                    px: 2,
+                    py: 1,
+                    flexShrink: 0,
+                    '&:hover': { bgcolor: '#FFB300' },
+                  }}
+                >
+                  Open in Maps
+                </Button>
+              </Box>
+            </Paper>
+          </Grid>
+
+          {/* Form side (commented out — replaced with Google Map)
           <Grid size={{ xs: 12, md: 7 }}>
             <Paper
               elevation={0}
@@ -229,14 +321,17 @@ export default function ContactSection() {
               </Grid>
             </Paper>
           </Grid>
+          */}
         </Grid>
       </Container>
 
+      {/* Form submission snackbar (commented out)
       <Snackbar open={snack} autoHideDuration={4000} onClose={() => setSnack(false)} anchorOrigin={{ vertical: 'bottom', horizontal: 'center' }}>
         <Alert onClose={() => setSnack(false)} severity="success" sx={{ borderRadius: 0 }}>
-          Thank you! We'll get back to you within 24 hours.
+          Thank you! We&apos;ll get back to you within 24 hours.
         </Alert>
       </Snackbar>
+      */}
     </Box>
   );
 }

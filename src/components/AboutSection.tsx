@@ -1,6 +1,6 @@
 'use client';
 import React from 'react';
-import { Box, Container, Grid, Typography, Button, Chip } from '@mui/material';
+import { Box, Container, Grid, Typography, Button } from '@mui/material';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import CheckCircleOutlineIcon from '@mui/icons-material/CheckCircleOutlined';
 
@@ -18,20 +18,29 @@ export default function AboutSection() {
     <Box id="about" sx={{ py: { xs: 8, md: 12 }, bgcolor: '#fff' }}>
       <Container maxWidth="xl">
         <Grid container spacing={{ xs: 6, md: 10 }} sx={{ alignItems: 'center' }}>
-          {/* Image side */}
+          {/* Video side */}
           <Grid size={{ xs: 12, md: 6 }}>
             <Box sx={{ position: 'relative' }}>
-              <Box
-                component="img"
-                src="/assets/images/bg4.jpeg"
-                alt="Crane manufacturing facility"
-                sx={{
-                  width: '100%',
-                  height: { xs: 320, md: 480 },
-                  objectFit: 'cover',
-                  display: 'block',
-                }}
-              />
+              <Box sx={{ overflow: 'hidden', width: '100%', height: { xs: 320, md: 480 } }}>
+                <Box
+                  component="video"
+                  src="/assets/images/video/cranevideo.mp4"
+                  poster="/assets/images/bg4.jpeg"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  aria-label="Crane manufacturing facility video"
+                  sx={{
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    display: 'block',
+                    transform: 'scale(1.16)',
+                    transformOrigin: '50% 8%',
+                  }}
+                />
+              </Box>
               {/* Overlay badge */}
               <Box
                 sx={{

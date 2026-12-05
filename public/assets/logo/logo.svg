@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 100" width="440" height="100" role="img" aria-label="S Four S Engineering Logo">
+  
+  <rect x="4" y="4" width="92" height="92" fill="#004785" />
+  <polygon points="24,25 76,25 86,36 86,64 76,75 24,75 14,64 14,36" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="miter" />
+  <text x="50" y="61" text-anchor="middle" font-family="&#39;Montserrat&#39;, &#39;Arial Black&#39;, sans-serif" font-size="31" font-weight="900" letter-spacing="0.5" fill="#FFFFFF">S4S</text>
+
+  
+  <text x="114" y="51" font-family="&#39;Montserrat&#39;, &#39;Arial Black&#39;, sans-serif" font-size="40" font-weight="800" letter-spacing="1.8" fill="#004785">
+    S FOUR S
+  </text>
+  <text x="114" y="86" font-family="&#39;Montserrat&#39;, &#39;Arial Black&#39;, sans-serif" font-size="29" font-weight="800" letter-spacing="1.6" fill="#004785">
+    ENGINEERING
+  </text>
+</svg>

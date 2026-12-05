@@ -9,6 +9,10 @@ export const metadata: Metadata = {
   title: "Crane Lifting Solutions — EOT Crane Manufacturer India",
   description:
     "Leading EOT crane manufacturer providing overhead cranes, gantry cranes, jib cranes and wire rope hoists for manufacturing plants, warehouses and industrial facilities across India.",
+  icons: {
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+    shortcut: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({
