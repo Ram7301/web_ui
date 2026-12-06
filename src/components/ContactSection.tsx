@@ -179,7 +179,7 @@ export default function ContactSection() {
               >
                 <Box>
                   <Typography sx={{ fontWeight: 800, fontSize: '0.9rem', color: '#FFC107', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-                    S Four S Engineering — Office
+                    S4S Engineering — Office
                   </Typography>
                   <Typography sx={{ color: 'rgba(255,255,255,0.75)', fontSize: '0.8rem', mt: 0.3 }}>
                     43/4, Vadugan Thottam, Donbosco Puram, Vellakinaru, Coimbatore - 641 029.

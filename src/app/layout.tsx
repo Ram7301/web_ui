@@ -11,13 +11,13 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://s4sengineering.com
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "S Four S Engineering — EOT & Industrial Crane Manufacturer in Coimbatore, India",
-    template: "%s | S Four S Engineering",
+    default: "S4S Engineering — EOT & Industrial Crane Manufacturer in Coimbatore, India",
+    template: "%s | S4S Engineering",
   },
   description:
-    "S Four S Engineering manufactures EOT cranes, overhead cranes, gantry cranes, jib cranes, wire rope hoists, and custom industrial lifting solutions with 25+ years of experience, serving Coimbatore, Tamil Nadu, and across India.",
+    "S4S Engineering manufactures EOT cranes, overhead cranes, gantry cranes, jib cranes, wire rope hoists, and custom industrial lifting solutions with 25+ years of experience, serving Coimbatore, Tamil Nadu, and across India.",
   keywords: [
-    "S Four S Engineering",
+    "S4S Engineering",
     "EOT crane manufacturer",
     "overhead crane manufacturer",
     "gantry crane manufacturer",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
     "material handling equipment",
     "crane maintenance and AMC",
   ],
-  authors: [{ name: "S Four S Engineering" }],
-  creator: "S Four S Engineering",
-  publisher: "S Four S Engineering",
+  authors: [{ name: "S4S Engineering" }],
+  creator: "S4S Engineering",
+  publisher: "S4S Engineering",
   category: "Industrial Manufacturing",
   alternates: {
     canonical: "/",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "/",
-    siteName: "S Four S Engineering",
-    title: "S Four S Engineering — EOT & Industrial Crane Manufacturer",
+    siteName: "S4S Engineering",
+    title: "S4S Engineering — EOT & Industrial Crane Manufacturer",
     description:
       "Precision-engineered EOT cranes, overhead cranes, gantry cranes, jib cranes, wire rope hoists, and 24x7 crane maintenance solutions across India.",
     images: [
@@ -49,13 +49,13 @@ export const metadata: Metadata = {
         url: "/assets/images/hero_section/hero_image_1.png",
         width: 1200,
         height: 630,
-        alt: "S Four S Engineering — Industrial EOT Crane Solutions",
+        alt: "S4S Engineering — Industrial EOT Crane Solutions",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "S Four S Engineering — EOT & Industrial Crane Manufacturer",
+    title: "S4S Engineering — EOT & Industrial Crane Manufacturer",
     description:
       "EOT cranes, overhead cranes, gantry cranes, jib cranes, wire rope hoists, and AMC services in Coimbatore & across India.",
     images: ["/assets/images/hero_section/hero_image_1.png"],
@@ -80,7 +80,7 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  name: "S Four S Engineering",
+  name: "S4S Engineering",
   description:
     "Industrial crane manufacturer offering EOT cranes, overhead cranes, gantry cranes, jib cranes, wire rope hoists, and crane maintenance & AMC services across India.",
   url: SITE_URL,
