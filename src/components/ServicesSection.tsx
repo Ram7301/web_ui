@@ -122,7 +122,7 @@ export default function ServicesSection() {
                   <Typography sx={{ color: '#666', fontSize: '0.875rem', lineHeight: 1.7 }}>
                     {service.description}
                   </Typography>
-                  <Box
+                  {/* <Box
                     sx={{
                       mt: 2,
                       display: 'flex',
@@ -139,7 +139,7 @@ export default function ServicesSection() {
                     }}
                   >
                     Learn More <ArrowForwardIcon sx={{ fontSize: '0.9rem' }} />
-                  </Box>
+                  </Box> */}
                 </CardContent>
               </Card>
             </Grid>

@@ -13,17 +13,11 @@ import EmailIcon from '@mui/icons-material/Email';
 import LocationOnIcon from '@mui/icons-material/LocationOn';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 
-// Update this with your exact office coordinates (e.g. '11.0698,76.9560')
-const OFFICE_LOCATION_QUERY =
-  '43/4, Vadugan Thottam, Donbosco Puram, Vellakinaru, Coimbatore - 641 029';
+const OFFICE_COORDINATES = '11.080289112530503,76.9680787615023';
 
-const GOOGLE_MAPS_EMBED_URL = `https://maps.google.com/maps?q=${encodeURIComponent(
-  OFFICE_LOCATION_QUERY
-)}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+const GOOGLE_MAPS_EMBED_URL = `https://maps.google.com/maps?q=${OFFICE_COORDINATES}&ll=${OFFICE_COORDINATES}&z=16&ie=UTF8&iwloc=&output=embed`;
 
-const GOOGLE_MAPS_LINK_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-  OFFICE_LOCATION_QUERY
-)}`;
+const GOOGLE_MAPS_LINK_URL = `https://www.google.com/maps/search/?api=1&query=${OFFICE_COORDINATES}`;
 
 /* Form imports & config (uncomment if re-enabling the enquiry form)
 import { useState } from 'react';
@@ -106,7 +100,7 @@ export default function ContactSection() {
             {/* Contact details */}
             {[
               { icon: <PhoneIcon />, label: 'Call Us', value: '+91 99448 24727' },
-              { icon: <EmailIcon />, label: 'Email', value: 'info@cranelifting.in' },
+              { icon: <EmailIcon />, label: 'Email', value: 's4sengineeringsolution@gmail.com' },
               {
                 icon: <LocationOnIcon />,
                 label: 'Our Office',

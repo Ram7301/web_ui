@@ -87,7 +87,7 @@ const jsonLd = {
   logo: `${SITE_URL}/assets/logo/logo.svg`,
   image: `${SITE_URL}/assets/images/hero_section/hero_image_1.png`,
   telephone: "+91-99448-24727",
-  email: "info@cranelifting.in",
+  email: "s4sengineeringsolution@gmail.com",
   address: {
     "@type": "PostalAddress",
     streetAddress: "43/4, Vadugan Thottam, Donbosco Puram, Vellakinaru",

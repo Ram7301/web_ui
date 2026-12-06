@@ -25,7 +25,7 @@ export default function AboutSection() {
                 <Box
                   component="video"
                   src="/assets/images/video/cranevideo.mp4"
-                  poster="/assets/images/bg4.jpeg"
+                  poster="/assets/images/hero_section/hero_image_1.png"
                   autoPlay
                   loop
                   muted
