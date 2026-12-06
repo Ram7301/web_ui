@@ -6,7 +6,7 @@ import theme from "@/theme/theme";
 import "./globals.css";
 
 // Update NEXT_PUBLIC_SITE_URL in env or replace fallback with your production domain
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://sfoursengineering.in";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://s4sengineering.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
