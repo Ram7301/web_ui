@@ -111,9 +111,9 @@ export default function AboutSection() {
             </Typography>
 
             <Typography sx={{ color: '#555', fontSize: '0.95rem', lineHeight: 1.8, mb: 2 }}>
-              We are an established <strong>Crane Manufacturer</strong> with over 25 years of experience.
-              We have helped businesses move materials around their facilities with crane systems planned
-              for their day-to-day work and site requirements.
+              <strong>S4S Engineering</strong> is an established <strong>Crane Manufacturer in Coimbatore, Tamil Nadu</strong> with
+              over 25 years of experience. We have helped businesses across India move materials around
+              their facilities with crane systems planned for their day-to-day work and site requirements.
             </Typography>
             <Typography sx={{ color: '#555', fontSize: '0.95rem', lineHeight: 1.8, mb: 3 }}>
               Our range includes EOT cranes, overhead cranes, gantry cranes, jib cranes, wire rope hoists

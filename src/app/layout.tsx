@@ -18,7 +18,10 @@ export const metadata: Metadata = {
     "S4S Engineering manufactures EOT cranes, overhead cranes, gantry cranes, jib cranes, wire rope hoists, and custom industrial lifting solutions with 25+ years of experience, serving Coimbatore, Tamil Nadu, and across India.",
   keywords: [
     "S4S Engineering",
+    "S4S Engineering Coimbatore",
+    "S Four S Engineering",
     "EOT crane manufacturer",
+    "EOT crane manufacturer Coimbatore",
     "overhead crane manufacturer",
     "gantry crane manufacturer",
     "jib crane",
@@ -75,14 +78,17 @@ export const metadata: Metadata = {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     shortcut: "/favicon.svg",
   },
+  // Paste your Google Search Console verification token here if using HTML meta tag verification:
+  // verification: { google: "YOUR_GOOGLE_VERIFICATION_CODE" },
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "S4S Engineering",
+  alternateName: "S Four S Engineering",
   description:
-    "Industrial crane manufacturer offering EOT cranes, overhead cranes, gantry cranes, jib cranes, wire rope hoists, and crane maintenance & AMC services across India.",
+    "Industrial crane manufacturer in Coimbatore offering EOT cranes, overhead cranes, gantry cranes, jib cranes, wire rope hoists, and crane maintenance & AMC services across India.",
   url: SITE_URL,
   logo: `${SITE_URL}/assets/logo/logo.svg`,
   image: `${SITE_URL}/assets/images/hero_section/hero_image_1.png`,
@@ -95,6 +101,11 @@ const jsonLd = {
     addressRegion: "Tamil Nadu",
     postalCode: "641029",
     addressCountry: "IN",
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: 11.080289112530503,
+    longitude: 76.9680787615023,
   },
   areaServed: "IN",
   knowsAbout: [
