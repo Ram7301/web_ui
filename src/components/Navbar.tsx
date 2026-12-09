@@ -1,5 +1,6 @@
 'use client';
 import React, { useState, useEffect } from 'react';
+import Link from 'next/link';
 import {
   AppBar,
   Toolbar,
@@ -17,6 +18,9 @@ import {
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
+import LoginIcon from '@mui/icons-material/Login';
+import ReceiptLongIcon from '@mui/icons-material/ReceiptLong';
+import { AUTH_CHANGE_EVENT, isAuthenticated } from '@/lib/auth';
 
 const navLinks = [
   { label: 'Home', href: '#home' },
@@ -29,7 +33,19 @@ const navLinks = [
 
 export default function Navbar() {
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [loggedIn, setLoggedIn] = useState(false);
   const trigger = useScrollTrigger({ disableHysteresis: true, threshold: 50 });
+
+  useEffect(() => {
+    const syncAuth = () => setLoggedIn(isAuthenticated());
+    syncAuth();
+    window.addEventListener(AUTH_CHANGE_EVENT, syncAuth);
+    window.addEventListener('storage', syncAuth);
+    return () => {
+      window.removeEventListener(AUTH_CHANGE_EVENT, syncAuth);
+      window.removeEventListener('storage', syncAuth);
+    };
+  }, []);
 
   return (
     <>
@@ -99,6 +115,28 @@ export default function Navbar() {
               >
                 Get a Quote
               </Button>
+              <Button
+                component={Link}
+                href={loggedIn ? '/quotes' : '/login'}
+                variant="outlined"
+                startIcon={loggedIn ? <ReceiptLongIcon /> : <LoginIcon />}
+                sx={{
+                  ml: 1,
+                  borderColor: '#1a1a1a',
+                  color: '#1a1a1a',
+                  fontWeight: 700,
+                  fontSize: '0.82rem',
+                  px: 2,
+                  py: 0.9,
+                  '&:hover': {
+                    borderColor: '#0A4B8F',
+                    bgcolor: '#0A4B8F',
+                    color: '#fff',
+                  },
+                }}
+              >
+                {loggedIn ? 'Quote List' : 'Login'}
+              </Button>
             </Box>
 
             {/* Mobile menu */}
@@ -130,9 +168,26 @@ export default function Navbar() {
               </ListItem>
             ))}
           </List>
-          <Box sx={{ px: 2, mt: 2 }}>
-            <Button fullWidth variant="contained" href="#contact" sx={{ bgcolor: '#FFC107', color: '#000', fontWeight: 700 }}>
+          <Box sx={{ px: 2, mt: 2, display: 'flex', flexDirection: 'column', gap: 1.5 }}>
+            <Button
+              fullWidth
+              variant="contained"
+              href="#contact"
+              onClick={() => setDrawerOpen(false)}
+              sx={{ bgcolor: '#FFC107', color: '#000', fontWeight: 700 }}
+            >
               Get a Quote
+            </Button>
+            <Button
+              fullWidth
+              component={Link}
+              href={loggedIn ? '/quotes' : '/login'}
+              variant="outlined"
+              startIcon={loggedIn ? <ReceiptLongIcon /> : <LoginIcon />}
+              onClick={() => setDrawerOpen(false)}
+              sx={{ borderColor: '#1a1a1a', color: '#1a1a1a', fontWeight: 700 }}
+            >
+              {loggedIn ? 'Quote List' : 'Login'}
             </Button>
           </Box>
         </Box>
