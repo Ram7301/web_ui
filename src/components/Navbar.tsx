@@ -69,7 +69,7 @@ export default function Navbar() {
               <Box
                 component="img"
                 src="/assets/logo/logo.svg"
-                alt="S4S Engineering Logo"
+                alt="S Four S Engineering Logo"
                 sx={{
                   height: { xs: 40, md: 48 },
                   width: 'auto',

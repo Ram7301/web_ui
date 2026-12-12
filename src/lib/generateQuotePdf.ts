@@ -75,12 +75,14 @@ export async function buildQuotePdf(quote: QuoteRecord): Promise<jsPDF> {
   doc.setFontSize(10);
   doc.text(quote.docType, pageWidth / 2, y + 3, { align: 'center' });
 
-  doc.setFont('helvetica', 'normal');
-  doc.setFontSize(7.5);
-  doc.setTextColor(90, 95, 105);
-  doc.text(quote.copyLabel || 'ORIGINAL FOR RECIPIENT', pageWidth - margin, y + 3, {
-    align: 'right',
-  });
+  if (quote.copyLabel?.trim()) {
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(7.5);
+    doc.setTextColor(90, 95, 105);
+    doc.text(quote.copyLabel.trim(), pageWidth - margin, y + 3, {
+      align: 'right',
+    });
+  }
 
   y += 6;
 
@@ -113,7 +115,7 @@ export async function buildQuotePdf(quote: QuoteRecord): Promise<jsPDF> {
   doc.setTextColor(...NAVY);
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(18);
-  doc.text(quote.companyName || 'S4S ENGINEERING', rightCenterX, y + 8.5, {
+  doc.text(quote.companyName || 'S FOUR S ENGINEERING', rightCenterX, y + 8.5, {
     align: 'center',
   });
 
@@ -395,12 +397,14 @@ export async function buildQuotePdf(quote: QuoteRecord): Promise<jsPDF> {
   drawBoxedHeader(doc, margin, leftY, leftSummaryW, 6.5, 'Payment Mode', 'center');
   leftY += 6.5;
   doc.rect(margin, leftY, leftSummaryW, 7.5, 'S');
-  doc.setTextColor(...TEXT_DARK);
-  doc.setFont('helvetica', 'bold');
-  doc.setFontSize(8);
-  doc.text(quote.paymentMode || quote.companyName, margin + leftSummaryW / 2, leftY + 5, {
-    align: 'center',
-  });
+  if (quote.paymentMode?.trim()) {
+    doc.setTextColor(...TEXT_DARK);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(8);
+    doc.text(quote.paymentMode.trim(), margin + leftSummaryW / 2, leftY + 5, {
+      align: 'center',
+    });
+  }
 
   y = Math.max(leftY + 10, y + taxRowH + amountRows.length * 6.5 + 3);
 
@@ -454,7 +458,7 @@ export async function buildQuotePdf(quote: QuoteRecord): Promise<jsPDF> {
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(8.2);
   doc.setTextColor(...TEXT_DARK);
-  doc.text(`For ${quote.companyName || 'S4S ENGINEERING'}`, sigCenterX, y - 0.5, {
+  doc.text(`For ${quote.companyName || 'S FOUR S ENGINEERING'}`, sigCenterX, y - 0.5, {
     align: 'center',
   });
 
@@ -471,7 +475,7 @@ export async function buildQuotePdf(quote: QuoteRecord): Promise<jsPDF> {
 export async function downloadQuotePdf(quote: QuoteRecord): Promise<void> {
   const doc = await buildQuotePdf(quote);
   const safeBill = (quote.billNo || quote.id).replace(/[^a-zA-Z0-9_-]+/g, '-');
-  const prefix = quote.docType === 'Quotation' ? 'S4S-Quotation' : 'S4S-Tax-Invoice';
+  const prefix = quote.docType === 'Quotation' ? 'S-Four-S-Quotation' : 'S-Four-S-Tax-Invoice';
   doc.save(`${prefix}-${safeBill}.pdf`);
 }
 

@@ -1,4 +1,4 @@
-export const STATIC_AUTH_EMAIL = 's4sengineeringsolution@gmail.com';
+export const STATIC_AUTH_EMAIL = 'info@s4sengineering.com';
 export const STATIC_AUTH_PASSWORD = 'Admin$4321';
 
 const AUTH_STORAGE_KEY = 's4s_auth_session';

@@ -79,7 +79,7 @@ export default function LoginPage() {
             <Box
               component="img"
               src="/assets/logo/logo.svg"
-              alt="S4S Engineering Logo"
+              alt="S Four S Engineering Logo"
               sx={{ height: 52, width: 'auto', display: 'block' }}
             />
           </Box>

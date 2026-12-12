@@ -36,7 +36,7 @@ export default function Footer() {
               <Box
                 component="img"
                 src="/assets/logo/logo.svg"
-                alt="S4S Engineering Logo"
+                alt="S Four S Engineering Logo"
                 sx={{
                   height: 44,
                   width: 'auto',
@@ -112,7 +112,7 @@ export default function Footer() {
             </Typography>
             {[
               { icon: <PhoneIcon sx={{ fontSize: '0.9rem' }} />, text: '+91 99448 24727' },
-              { icon: <EmailIcon sx={{ fontSize: '0.9rem' }} />, text: 's4sengineeringsolution@gmail.com' },
+              { icon: <EmailIcon sx={{ fontSize: '0.9rem' }} />, text: 'info@s4sengineering.com' },
               { icon: <LocationOnIcon sx={{ fontSize: '0.9rem' }} />, text: '43/4, Vadugan Thottam, Donbosco Puram, Vellakinaru, Coimbatore - 641 029.' },
             ].map((item, i) => (
               <Box key={i} sx={{ display: 'flex', gap: 1.5, mb: 2, alignItems: 'flex-start' }}>
@@ -129,7 +129,7 @@ export default function Footer() {
 
         <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, justifyContent: 'space-between', gap: 2 }}>
           <Typography sx={{ color: 'rgba(255,255,255,0.3)', fontSize: '0.8rem' }}>
-            © 2026 S4S Engineering. All Rights Reserved.
+            © 2026 S Four S Engineering. All Rights Reserved.
           </Typography>
           <Box sx={{ display: 'flex', gap: 3 }}>
             {['Privacy Policy', 'Contact'].map((link) => (

@@ -85,15 +85,15 @@ export const DEFAULT_TERMS: string[] = [
 ];
 
 export const DEFAULT_COMPANY_INFO = {
-  companyName: 'S4S ENGINEERING',
+  companyName: 'S FOUR S ENGINEERING',
   companyTagline: 'CRANES & HOISTS',
   companyAddress: '43/4, Vadugan Thottam, Donbosco Puram, Vellakinaru, Coimbatore - 641 029.',
   companyPhone: '+91 99448 24727, 97902 61637',
   companyGstin: '33JNXPK8507B1ZN',
-  companyEmail: 's4sengineeringsolution@gmail.com',
+  companyEmail: 'info@s4sengineering.com',
   bankName: 'STATE BANK OF INDIA',
   accountNo: '44678207054',
-  accountHolderName: 'S4S ENGINEERING',
+  accountHolderName: 'S FOUR S ENGINEERING',
   ifscCode: 'SBIN0011061',
   branch: 'SARAVANAMPATTY',
 };
@@ -278,7 +278,7 @@ export function createEmptyQuote(billNo = '1'): QuoteRecord {
     ],
     advance: 0,
     previousBalance: 0,
-    paymentMode: 'S4S ENGINEERING',
+    paymentMode: 'S FOUR S ENGINEERING',
     terms: [...DEFAULT_TERMS],
     createdAt: now,
     updatedAt: now,
@@ -358,7 +358,7 @@ function createSeedQuotes(): QuoteRecord[] {
       ],
       advance: 0,
       previousBalance: 0,
-      paymentMode: 'S4S ENGINEERING',
+      paymentMode: 'S FOUR S ENGINEERING',
       terms: [...DEFAULT_TERMS],
       createdAt: now,
       updatedAt: now,

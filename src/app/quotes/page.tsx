@@ -180,7 +180,7 @@ export default function QuotesPage() {
                 <Box
                   component="img"
                   src="/assets/logo/logo.svg"
-                  alt="S4S Engineering Logo"
+                  alt="S Four S Engineering Logo"
                   sx={{ height: { xs: 36, md: 42 }, width: 'auto', display: 'block' }}
                 />
               </Box>
@@ -249,25 +249,10 @@ export default function QuotesPage() {
               Quotes &amp; Tax Invoices
             </Typography>
             <Typography sx={{ color: '#666', fontSize: '0.9rem', mt: 0.5 }}>
-              Create, edit, duplicate, and export S4S Engineering PDF bills.
+              Create, edit, duplicate, and export S Four S Engineering PDF bills.
             </Typography>
           </Box>
           <Box sx={{ display: 'flex', gap: 1.5, flexWrap: 'wrap' }}>
-            <Button
-              variant="outlined"
-              size="large"
-              startIcon={<RestartAltIcon />}
-              onClick={handleLoadSamples}
-              sx={{
-                borderColor: '#0A4B8F',
-                color: '#0A4B8F',
-                fontWeight: 700,
-                px: 2.5,
-                py: 1.3,
-              }}
-            >
-              Load Sample Data
-            </Button>
             <Button
               variant="contained"
               size="large"
